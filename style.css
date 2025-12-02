@@ -5,9 +5,46 @@
     margin: 0 auto;
 }
 .child1{
-    height: 130;
+    min-width:200px ;
+    height:150px;
+    background-color: #b60e0e;
+    color: #fff;
     
+}
+.child2{
+    min-width:200px ;
+    height:170px;
+    background-color: #a411df;
+    color: #fff;
+    
+}
 
-
+.child3{
+    min-width:300px;
+    height: 200px;;
+    background-color: #0b013f;
+    color: #fff;
+    
+}
+.child4{
+    min-width:250px;
+    height:300px;
+    background-color: #ffee07e7;
+    color: #fff;
+    
+}
+.child5{
+    min-width:100;
+    height:400px;
+    background-color: #f72463e7;
+    color: #fff;
+    
+}
+.child6{
+    min-width:250px;
+    height:180px;
+    background-color: #00ff88e7;
+    color: #fff;
+    
 }
 
